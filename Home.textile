@@ -1,1 +1,5 @@
 Welcome to the enju_flower wiki!
+
+h2. 開発の経緯
+プロジェクトのメーリングリストの過去ログをごらんください。ユーザ名とパスワードはそれぞれ"next-l"です。
+* "[next-l:875] Enju Flower":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/ml/msg00863.html
