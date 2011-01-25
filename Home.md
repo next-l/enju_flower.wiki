@@ -12,6 +12,10 @@ Next-L Enju Flower は、図書館向けの資料検索システムです。[Nex
 
 [[インストール|Install]]を参照してください。
 
+## 連絡先 (contact)
+
+このソースコードリポジトリは、 [田辺浩介](http://mwr.mediacom.keio.ac.jp/~tanabe/)が管理しています。
+
 ## 関係するプロジェクト
 
 * [Next-L Enju Root](https://github.com/nabeta/enju_root/wiki)
