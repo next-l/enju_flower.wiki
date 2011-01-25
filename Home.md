@@ -12,5 +12,5 @@
 
 ## 関係するプロジェクト
 
-* "Next-L Enju Root":http://github.com/nabeta/enju_root/wiki
-* "Next-L Enju Leaf":http://github.com/nabeta/enju_leaf/wiki
+* [[Next-L Enju Root|http://github.com/nabeta/enju_root/wiki]]
+* [[Next-L Enju Leaf|http://github.com/nabeta/enju_leaf/wiki]]
