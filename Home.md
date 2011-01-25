@@ -6,6 +6,10 @@ h2. 開発の経緯
 
 * "[next-l:875] Enju Flower（仮）":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/ml/msg00863.html
 
+h2. インストール
+
+[[インストール|Install]]を参照してください。
+
 h2. 関係するプロジェクト
 
 * "Next-L Enju Root":http://github.com/nabeta/enju_root/wiki
