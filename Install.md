@@ -1,8 +1,9 @@
 # インストール
 
-[enju_leaf](https://github.com/nabeta/enju_leaf)をインストールします。
+まず、[enju_leaf](https://github.com/nabeta/enju_leaf)をインストールします。
 
-ソースコードを取得します。
+enju_flowerのソースコードを取得します。
+
 <pre>
 $ git clone git://github.com/nabeta/enju_flower.git
 $ cd enju_flower
