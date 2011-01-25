@@ -4,7 +4,7 @@
 
 プロジェクトのメーリングリストの過去ログをごらんください。ユーザ名とパスワードはそれぞれ"next-l"です。
 
-* "[next-l:875] Enju Flower（仮）":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/ml/msg00863.html
+* [[[next-l:875] Enju Flower（仮）|http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/ml/msg00863.html]]
 
 ## インストール
 
