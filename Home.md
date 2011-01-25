@@ -1,5 +1,7 @@
 # Next-L Enju Flower
 
+Next-L Enju Flower は、図書館向けの資料検索システムです。[Next-L Enju Leaf](http://github.com/nabeta/enju_leaf/wiki) と同時に使用することを前提としています。
+
 ## 開発の経緯
 
 プロジェクトのメーリングリストの過去ログをごらんください。ユーザ名とパスワードはそれぞれ"next-l"です。
@@ -12,5 +14,5 @@
 
 ## 関係するプロジェクト
 
-* [[Next-L Enju Root|http://github.com/nabeta/enju_root/wiki]]
-* [[Next-L Enju Leaf|http://github.com/nabeta/enju_leaf/wiki]]
+* [Next-L Enju Root](https://github.com/nabeta/enju_root/wiki)
+* [Next-L Enju Leaf](https://github.com/nabeta/enju_leaf/wiki)
