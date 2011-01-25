@@ -1,4 +1,4 @@
-# Welcome to the enju_flower wiki!
+# Next-L Enju Flower
 
 ## 開発の経緯
 
