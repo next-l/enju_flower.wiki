@@ -6,7 +6,7 @@ Next-L Enju Flower は、図書館向けの資料検索システムです。[Nex
 
 プロジェクトのメーリングリストの過去ログをごらんください。ユーザ名とパスワードはそれぞれ"next-l"です。
 
-* [[[next-l:875] Enju Flower（仮）|http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/ml/msg00863.html]]
+* [[next-l:875] Enju Flower（仮）](https://ml-archive.sys.affrc.go.jp/archive/user/next-l/view.do/875)
 
 ## インストール
 
